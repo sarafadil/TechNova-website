@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie — TechNova</title>
+  <meta name="description" content="Découvrez nos réalisations : sites web, applications et designs créés par TechNova." />
+  <meta property="og:title" content="Galerie — TechNova" />
+  <meta property="og:description" content="Nos meilleures réalisations en images." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .hero-page {
+      background-color: var(--noir);
+      color: var(--blanc);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero-page h1 { font-size: 2rem; margin-bottom: 10px; }
+    .hero-page p  { color: #9ca3af; }
+
+    /* Filtres */
+    .filtres {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 35px;
+    }
+
+    .filtres button {
+      padding: 7px 18px;
+      border: 1px solid #d1d5db;
+      border-radius: 20px;
+      background: white;
+      cursor: pointer;
+      font-size: 0.88rem;
+      color: var(--gris);
+    }
+
+    .filtres button.actif,
+    .filtres button:hover {
+      background-color: var(--noir);
+      color: white;
+      border-color: var(--noir);
+    }
+
+    /* Grille galerie */
+    .galerie {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .galerie-item {
+      border-radius: var(--rayon);
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+      position: relative;
+    }
+
+    .galerie-item picture img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s;
+    }
+
+    .galerie-item:hover picture img {
+      transform: scale(1.04);
+    }
+
+    .galerie-legende {
+      padding: 14px 16px;
+      background: white;
+    }
+
+    .galerie-legende h3 {
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .galerie-legende p {
+      font-size: 0.82rem;
+      color: var(--gris);
+    }
+
+    .tag {
+      display: inline-block;
+      background-color: var(--gris-clair);
+      color: var(--gris);
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: 10px;
+      margin-top: 6px;
+    }
+
+    /* Image mise en avant (grande) */
+    .galerie-item.large {
+      grid-column: span 2;
+    }
+
+    .galerie-item.large picture img {
+      height: 320px;
+    }
+
+    @media (max-width: 600px) {
+      .galerie-item.large {
+        grid-column: span 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav>
+      <div class="logo">Tech<span>Nova</span></div>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html" class="actif">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO PAGE -->
+    <section class="hero-page">
+      <h1>Nos réalisations</h1>
+      <p>Un aperçu de nos meilleurs projets</p>
+    </section>
+
+    <!-- GALERIE -->
+    <section class="section">
+      <div class="conteneur">
+
+        <!-- Filtres (visuels uniquement) -->
+        <div class="filtres" role="navigation" aria-label="Filtres de catégorie">
+          <button class="actif">Tous</button>
+          <button>Sites web</button>
+          <button>Applications</button>
+          <button>Design</button>
+          <button>E-commerce</button>
+        </div>
+
+        <!-- Grille avec srcset et picture -->
+        <div class="galerie">
+
+          <!-- Image large mise en avant -->
+          <div class="galerie-item large">
+            <picture>
+              <source
+                media="(min-width: 900px)"
+                srcset="https://picsum.photos/800/400?random=1 1x,
+                        https://picsum.photos/1600/800?random=1 2x"
+              />
+              <source
+                media="(min-width: 500px)"
+                srcset="https://picsum.photos/600/300?random=1"
+              />
+              <img
+                src="https://picsum.photos/400/200?random=1"
+                alt="Réalisation : site e-commerce BioStore Maroc"
+              />
+            </picture>
+            <div class="galerie-legende">
+              <h3>BioStore Maroc</h3>
+              <p>Boutique e-commerce complète avec paiement en ligne et gestion des stocks.</p>
+              <span class="tag">E-commerce</span>
+            </div>
+          </div>
+
+          <div class="galerie-item">
+            <picture>
+              <source
+                media="(min-width: 700px)"
+                srcset="https://picsum.photos/600/400?random=2 1x,
+                        https://picsum.photos/1200/800?random=2 2x"
+              />
+              <img
+                src="https://picsum.photos/400/300?random=2"
+                alt="Réalisation : application de gestion RH pour LogiTech"
+              />
+            </picture>
+            <div class="galerie-legende">
+              <h3>LogiTech RH App</h3>
+              <p>Application web de gestion des ressources humaines.</p>
+              <span class="tag">Application</span>
+            </div>
+          </div>
+
+          <div class="galerie-item">
+            <picture>
+              <source
+                media="(min-width: 700px)"
+                srcset="https://picsum.photos/600/400?random=3 1x,
+                        https://picsum.photos/1200/800?random=3 2x"
+              />
+              <img
+                src="https://picsum.photos/400/300?random=3"
+                alt="Réalisation : site vitrine pour Atelier Créatif"
+              />
+            </picture>
+            <div class="galerie-legende">
+              <h3>Atelier Créatif</h3>
+              <p>Site vitrine élégant pour une artiste peintre casablancaise.</p>
+              <span class="tag">Site web</span>
+            </div>
+          </div>
+
+          <div class="galerie-item">
+            <picture>
+              <source
+                media="(min-width: 700px)"
+                srcset="https://picsum.photos/600/400?random=4 1x,
+                        https://picsum.photos/1200/800?random=4 2x"
+              />
+              <img
+                src="https://picsum.photos/400/300?random=4"
+                alt="Réalisation : refonte du design de MediCare Clinic"
+              />
+            </picture>
+            <div class="galerie-legende">
+              <h3>MediCare Clinic</h3>
+              <p>Refonte complète de l'identité visuelle et du site web.</p>
+              <span class="tag">Design</span>
+            </div>
+          </div>
+
+          <div class="galerie-item">
+            <picture>
+              <source
+                media="(min-width: 700px)"
+                srcset="https://picsum.photos/600/400?random=5 1x,
+                        https://picsum.photos/1200/800?random=5 2x"
+              />
+              <img
+                src="https://picsum.photos/400/300?random=5"
+                alt="Réalisation : dashboard analytique pour FinTrack"
+              />
+            </picture>
+            <div class="galerie-legende">
+              <h3>FinTrack Dashboard</h3>
+              <p>Interface de visualisation de données financières en temps réel.</p>
+              <span class="tag">Application</span>
+            </div>
+          </div>
+
+          <div class="galerie-item">
+            <picture>
+              <source
+                media="(min-width: 700px)"
+                srcset="https://picsum.photos/600/400?random=6 1x,
+                        https://picsum.photos/1200/800?random=6 2x"
+              />
+              <img
+                src="https://picsum.photos/400/300?random=6"
+                alt="Réalisation : site de réservation pour Riad El Andalous"
+              />
+            </picture>
+            <div class="galerie-legende">
+              <h3>Riad El Andalous</h3>
+              <p>Système de réservation en ligne pour un hôtel traditionnel.</p>
+              <span class="tag">Site web</span>
+            </div>
+          </div>
+
+          <div class="galerie-item">
+            <picture>
+              <source
+                media="(min-width: 700px)"
+                srcset="https://picsum.photos/600/400?random=7 1x,
+                        https://picsum.photos/1200/800?random=7 2x"
+              />
+              <img
+                src="https://picsum.photos/400/300?random=7"
+                alt="Réalisation : application mobile pour GreenDelivery"
+              />
+            </picture>
+            <div class="galerie-legende">
+              <h3>GreenDelivery</h3>
+              <p>Application de suivi de livraison écologique en temps réel.</p>
+              <span class="tag">Application</span>
+            </div>
+          </div>
+
+          <div class="galerie-item">
+            <picture>
+              <source
+                media="(min-width: 700px)"
+                srcset="https://picsum.photos/600/400?random=8 1x,
+                        https://picsum.photos/1200/800?random=8 2x"
+              />
+              <img
+                src="https://picsum.photos/400/300?random=8"
+                alt="Réalisation : charte graphique pour StartupHub Maroc"
+              />
+            </picture>
+            <div class="galerie-legende">
+              <h3>StartupHub Maroc</h3>
+              <p>Identité visuelle complète pour un incubateur de startups.</p>
+              <span class="tag">Design</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grille">
+      <div>
+        <h4>TechNova</h4>
+        <p style="font-size:0.85rem;">Solutions numériques depuis 2018. Basés à Casablanca, Maroc.</p>
+      </div>
+      <div>
+        <h4>Plan du site</h4>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Développement web</a></li>
+          <li><a href="services.html">Design UI/UX</a></li>
+          <li><a href="services.html">Cloud</a></li>
+          <li><a href="services.html">SEO</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@technova.ma">contact@technova.ma</a></li>
+          <li><a href="tel:+212600000000">+212 6 00 00 00 00</a></li>
+          <li>Casablanca, Maroc</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p>© 2025 TechNova —
+        <a href="#" style="color:#9ca3af;">Mentions légales</a> ·
+        <a href="#" style="color:#9ca3af;">Politique de confidentialité</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>À propos — TechNova</title>
+  <meta name="description" content="Découvrez l'équipe TechNova, passionnés du numérique basés à Casablanca." />
+  <meta property="og:title" content="À propos — TechNova" />
+  <meta property="og:description" content="Notre équipe de passionnés à votre service." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .hero-page {
+      background-color: var(--noir);
+      color: var(--blanc);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero-page h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-page p {
+      color: #9ca3af;
+      font-size: 1rem;
+    }
+
+    /* Carte membre équipe */
+    .membre {
+      text-align: center;
+      border: 1px solid #e5e7eb;
+      border-radius: var(--rayon);
+      overflow: hidden;
+    }
+
+    .membre figure {
+      margin: 0;
+    }
+
+    .membre figure img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .membre figcaption {
+      padding: 16px;
+    }
+
+    .membre figcaption h3 {
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .membre figcaption .poste {
+      color: var(--bleu);
+      font-size: 0.85rem;
+      margin-bottom: 8px;
+    }
+
+    .membre figcaption p {
+      color: var(--gris);
+      font-size: 0.85rem;
+    }
+
+    /* Valeurs */
+    .valeur {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 20px;
+      border: 1px solid #e5e7eb;
+      border-radius: var(--rayon);
+      margin-bottom: 15px;
+    }
+
+    .valeur .icone {
+      font-size: 1.8rem;
+      flex-shrink: 0;
+    }
+
+    .valeur h3 {
+      margin-bottom: 5px;
+      font-size: 1rem;
+    }
+
+    .valeur p {
+      color: var(--gris);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav>
+      <div class="logo">Tech<span>Nova</span></div>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="about.html" class="actif">À propos</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO PAGE -->
+    <section class="hero-page">
+      <h1>Notre équipe</h1>
+      <p>Des passionnés du numérique à votre service depuis 2018</p>
+    </section>
+
+    <!-- HISTOIRE -->
+    <section class="section">
+      <div class="conteneur">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; flex-wrap:wrap;">
+          <div>
+            <h2 style="margin-bottom:16px;">Notre histoire</h2>
+            <p style="color:var(--gris); margin-bottom:12px;">
+              TechNova a été fondée en 2018 par trois amis passionnés de technologie,
+              avec un objectif simple : rendre le numérique accessible aux entreprises
+              de toutes tailles au Maroc et en Afrique.
+            </p>
+            <p style="color:var(--gris); margin-bottom:12px;">
+              En quelques années, nous avons accompagné plus de 150 clients dans leur
+              transformation digitale, de la startup au grand groupe.
+            </p>
+            <p style="color:var(--gris);">
+              Aujourd'hui, notre équipe de 12 personnes continue de grandir, portée
+              par la même passion et les mêmes valeurs qui nous ont fondés.
+            </p>
+          </div>
+          <div>
+           <picture>
+            <source
+                media="(min-width: 700px)"
+                srcset="../images/hist.webp"
+            />
+            <img
+                src="../images/hist.webp"
+                alt="L'équipe TechNova réunie dans les locaux"
+                style="border-radius:var(--rayon); width:100%;"
+            />
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÉQUIPE -->
+    <section class="section-grise">
+      <div class="conteneur">
+        <div class="titre-section">
+          <h2>L'équipe</h2>
+          <p>Les visages derrière TechNova</p>
+        </div>
+        <div class="grille-4">
+
+          <div class="membre">
+            <figure>
+              <img
+                src="../images/amine.jpg"
+                alt="Photo de Amine Benali, CEO et fondateur"
+              />
+              <figcaption>
+                <h3>Amine Benali</h3>
+                <p class="poste">CEO & Fondateur</p>
+                <p>Visionnaire et stratège, Amine pilote la croissance de TechNova depuis sa création.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="membre">
+            <figure>
+              <img
+                src="../images/sara.jpg"
+                alt="Photo de Sara Idrissi, Directrice technique"
+              />
+              <figcaption>
+                <h3>Sara Idrissi</h3>
+                <p class="poste">Directrice Technique</p>
+                <p>Experte en architecture cloud et développement fullstack depuis 8 ans.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="membre">
+            <figure>
+              <img
+                src="../images/youssef.jpg"
+                alt="Photo de Youssef Alaoui, Lead Designer"
+              />
+              <figcaption>
+                <h3>Youssef Alaoui</h3>
+                <p class="poste">Lead Designer</p>
+                <p>Passionné d'UI/UX, Youssef transforme les idées en interfaces intuitives.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="membre">
+            <figure>
+              <img
+                src="../images/nadia.jpg"
+                alt="Photo de Nadia Chaoui, Responsable marketing"
+              />
+              <figcaption>
+                <h3>Nadia Chaoui</h3>
+                <p class="poste">Responsable Marketing</p>
+                <p>Stratège digitale, Nadia gère la croissance et la visibilité de nos clients.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- NOS VALEURS -->
+    <section class="section">
+      <div class="conteneur">
+        <div class="titre-section">
+          <h2>Nos valeurs</h2>
+          <p>Ce qui nous guide au quotidien</p>
+        </div>
+        <div style="max-width:700px; margin:0 auto;">
+          <div class="valeur">
+            <div class="icone">💡</div>
+            <div>
+              <h3>Innovation</h3>
+              <p>Nous restons constamment à la pointe des technologies pour offrir les meilleures solutions.</p>
+            </div>
+          </div>
+          <div class="valeur">
+            <div class="icone">🤝</div>
+            <div>
+              <h3>Confiance</h3>
+              <p>Transparence et honnêteté dans chaque relation client, à chaque étape du projet.</p>
+            </div>
+          </div>
+          <div class="valeur">
+            <div class="icone">⭐</div>
+            <div>
+              <h3>Excellence</h3>
+              <p>Nous ne livrons que ce dont nous sommes fiers. La qualité est notre signature.</p>
+            </div>
+          </div>
+          <div class="valeur">
+            <div class="icone">🌍</div>
+            <div>
+              <h3>Impact local</h3>
+              <p>Nous croyons au potentiel numérique du Maroc et contribuons à son essor.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grille">
+      <div>
+        <h4>TechNova</h4>
+        <p style="font-size:0.85rem;">Solutions numériques depuis 2018. Basés à Casablanca, Maroc.</p>
+      </div>
+      <div>
+        <h4>Plan du site</h4>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Développement web</a></li>
+          <li><a href="services.html">Design UI/UX</a></li>
+          <li><a href="services.html">Cloud</a></li>
+          <li><a href="services.html">SEO</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@technova.ma">contact@technova.ma</a></li>
+          <li><a href="tel:+212600000000">+212 6 00 00 00 00</a></li>
+          <li>Casablanca, Maroc</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p>© 2025 TechNova —
+        <a href="#" style="color:#9ca3af;">Mentions légales</a> ·
+        <a href="#" style="color:#9ca3af;">Politique de confidentialité</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

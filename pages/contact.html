@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — TechNova</title>
+  <meta name="description" content="Contactez TechNova pour un devis gratuit ou pour toute question." />
+  <meta property="og:title" content="Contact — TechNova" />
+  <meta property="og:description" content="Écrivez-nous, nous répondons sous 24h." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .hero-page {
+      background-color: var(--noir);
+      color: var(--blanc);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero-page h1 { font-size: 2rem; margin-bottom: 10px; }
+    .hero-page p  { color: #9ca3af; }
+
+    /* Grille contact : formulaire + infos */
+    .contact-grille {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    @media (max-width: 700px) {
+      .contact-grille {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Infos de contact */
+    .info-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 22px;
+    }
+
+    .info-item .icone {
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .info-item h4 {
+      font-size: 0.9rem;
+      color: var(--gris);
+      margin-bottom: 3px;
+    }
+
+    .info-item p, .info-item a {
+      font-size: 0.95rem;
+      color: var(--noir);
+    }
+
+    /* Carte / iframe */
+    .carte-map {
+      border-radius: var(--rayon);
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+      margin-top: 40px;
+    }
+
+    .carte-map iframe {
+      width: 100%;
+      height: 350px;
+      border: none;
+      display: block;
+    }
+
+    /* Réseaux sociaux */
+    .reseaux {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .reseaux a {
+      display: inline-block;
+      background-color: var(--gris-clair);
+      color: var(--noir);
+      padding: 8px 16px;
+      border-radius: var(--rayon);
+      font-size: 0.88rem;
+      border: 1px solid #e5e7eb;
+    }
+
+    .reseaux a:hover {
+      background-color: var(--noir);
+      color: white;
+      text-decoration: none;
+    }
+
+    /* Confirmation envoi */
+    .message-succes {
+      display: none;
+      background-color: #d1fae5;
+      border: 1px solid #6ee7b7;
+      color: #065f46;
+      padding: 14px 18px;
+      border-radius: var(--rayon);
+      margin-top: 16px;
+      font-size: 0.92rem;
+    }
+
+    /* Ligne 2 colonnes dans le formulaire */
+    .deux-colonnes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    @media (max-width: 500px) {
+      .deux-colonnes { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav>
+      <div class="logo">Tech<span>Nova</span></div>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html" class="actif">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO PAGE -->
+    <section class="hero-page">
+      <h1>Contactez-nous</h1>
+      <p>Nous répondons dans les 24 heures 😊</p>
+    </section>
+
+    <!-- FORMULAIRE + INFOS -->
+    <section class="section">
+      <div class="conteneur">
+        <div class="contact-grille">
+
+          <!-- FORMULAIRE -->
+          <div>
+            <h2 style="margin-bottom:20px;">Envoyez-nous un message</h2>
+            <form action="#" method="post" class="formulaire">
+
+              <div class="deux-colonnes">
+                <div>
+                  <label for="prenom">Prénom *</label>
+                  <input type="text" id="prenom" name="prenom"
+                    placeholder="Sara" autocomplete="given-name" required />
+                </div>
+                <div>
+                  <label for="nom">Nom *</label>
+                  <input type="text" id="nom" name="nom"
+                    placeholder="Fadil" autocomplete="family-name" required />
+                </div>
+              </div>
+
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email"
+                placeholder="sara@email.com" autocomplete="email" required />
+
+              <label for="telephone">Téléphone</label>
+              <input type="tel" id="telephone" name="telephone"
+                placeholder="0612345678" autocomplete="tel"
+                pattern="0[67][0-9]{8}"
+                title="Format : 06 ou 07 suivi de 8 chiffres" />
+
+              <label for="entreprise">Entreprise</label>
+              <input type="text" id="entreprise" name="entreprise"
+                placeholder="Nom de votre société" autocomplete="organization" />
+
+              <label for="sujet">Sujet *</label>
+              <select id="sujet" name="sujet" required>
+                <option value="" disabled selected>Choisissez un sujet</option>
+                <option value="devis">Demande de devis</option>
+                <option value="dev">Développement web</option>
+                <option value="design">Design UI/UX</option>
+                <option value="cloud">Cloud & Hébergement</option>
+                <option value="seo">SEO & Marketing</option>
+                <option value="autre">Autre</option>
+              </select>
+
+              <label for="budget">Budget estimé</label>
+              <select id="budget" name="budget">
+                <option value="" disabled selected>Votre budget (optionnel)</option>
+                <option value="moins5k">Moins de 5 000 MAD</option>
+                <option value="5k-15k">5 000 – 15 000 MAD</option>
+                <option value="15k-50k">15 000 – 50 000 MAD</option>
+                <option value="plus50k">Plus de 50 000 MAD</option>
+              </select>
+
+              <label for="message">Message *</label>
+              <textarea id="message" name="message"
+                placeholder="Décrivez votre projet en quelques mots..."
+                maxlength="1000" required></textarea>
+
+              <label style="display:flex; align-items:flex-start; gap:8px; font-size:0.88rem; margin-top:14px;">
+                <input type="checkbox" name="cgu" required style="width:auto; margin-top:3px;" />
+                <span>J'accepte que mes données soient utilisées pour traiter ma demande *</span>
+              </label>
+
+              <button type="submit" class="btn" style="margin-top:18px; width:100%;">
+                Envoyer le message
+              </button>
+
+              <div class="message-succes" id="succes">
+                ✅ Merci ! Votre message a bien été envoyé. Nous vous répondrons sous 24h.
+              </div>
+
+            </form>
+          </div>
+
+          <!-- INFOS CONTACT -->
+          <div>
+            <h2 style="margin-bottom:20px;">Nos coordonnées</h2>
+
+            <div class="info-item">
+              <div class="icone">📍</div>
+              <div>
+                <h4>Adresse</h4>
+                <p>123 Boulevard Mohammed V<br />Casablanca 20000, Maroc</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="icone">📞</div>
+              <div>
+                <h4>Téléphone</h4>
+                <a href="tel:+212600000000">+212 6 00 00 00 00</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="icone">✉️</div>
+              <div>
+                <h4>E-mail</h4>
+                <a href="mailto:contact@technova.ma">contact@technova.ma</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="icone">🕐</div>
+              <div>
+                <h4>Horaires</h4>
+                <p>Lundi – Vendredi : 9h00 – 18h00<br />Samedi : 9h00 – 13h00</p>
+              </div>
+            </div>
+
+            <h3 style="margin-bottom:10px; font-size:0.95rem;">Suivez-nous</h3>
+            <div class="reseaux">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CARTE OPENSTREETMAP (sans clé API) -->
+        <div class="carte-map">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-7.65%2C33.55%2C-7.55%2C33.62&layer=mapnik&marker=33.589%2C-7.603"
+            title="Localisation de TechNova sur la carte, Casablanca Maroc"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <p style="font-size:0.8rem; color:var(--gris); margin-top:6px; text-align:right;">
+          <a href="https://www.openstreetmap.org/?mlat=33.589&mlon=-7.603#map=14/33.589/-7.603"
+             target="_blank" rel="noopener noreferrer">Voir en plein écran</a>
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grille">
+      <div>
+        <h4>TechNova</h4>
+        <p style="font-size:0.85rem;">Solutions numériques depuis 2018. Basés à Casablanca, Maroc.</p>
+      </div>
+      <div>
+        <h4>Plan du site</h4>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Développement web</a></li>
+          <li><a href="services.html">Design UI/UX</a></li>
+          <li><a href="services.html">Cloud</a></li>
+          <li><a href="services.html">SEO</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@technova.ma">contact@technova.ma</a></li>
+          <li><a href="tel:+212600000000">+212 6 00 00 00 00</a></li>
+          <li>Casablanca, Maroc</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p>© 2025 TechNova —
+        <a href="#" style="color:#9ca3af;">Mentions légales</a> ·
+        <a href="#" style="color:#9ca3af;">Politique de confidentialité</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

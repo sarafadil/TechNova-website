@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechNova — Solutions numériques</title>
+
+  <!-- SEO + Open Graph -->
+  <meta name="description" content="TechNova, votre partenaire en solutions numériques : développement web, design et conseil IT." />
+  <meta name="keywords" content="développement web, design, consulting, numérique, Maroc" />
+  <meta name="author" content="TechNova" />
+  <meta property="og:title" content="TechNova — Solutions numériques" />
+  <meta property="og:description" content="Votre partenaire en développement web et design." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://technova.ma" />
+  <meta property="og:image" content="https://picsum.photos/1200/630?grayscale" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* --- HERO --- */
+    .hero {
+      position: relative;
+      height: 520px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--blanc);
+      overflow: hidden;
+    }
+
+    .hero video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0,0,0,0.55);
+      z-index: 1;
+    }
+
+    .hero-texte {
+      position: relative;
+      z-index: 2;
+      max-width: 650px;
+      padding: 0 20px;
+    }
+
+    .hero-texte h1 {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .hero-texte p {
+      font-size: 1.1rem;
+      margin-bottom: 24px;
+      opacity: 0.9;
+    }
+
+    /* --- SERVICES --- */
+    .icone-service {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .carte h3 {
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    .carte p {
+      color: var(--gris);
+      font-size: 0.92rem;
+    }
+
+    /* --- TÉMOIGNAGES --- */
+    .temoignage {
+      background-color: var(--blanc);
+      border-left: 4px solid var(--bleu);
+      padding: 20px 25px;
+      border-radius: var(--rayon);
+    }
+
+    .temoignage blockquote {
+      font-style: italic;
+      color: #374151;
+      margin-bottom: 10px;
+    }
+
+    .temoignage cite {
+      font-size: 0.85rem;
+      color: var(--gris);
+    }
+
+    @media (max-width: 600px) {
+      .hero-texte h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav>
+      <div class="logo">Tech<span>Nova</span></div>
+      <ul>
+        <li><a href="index.html" class="actif">Accueil</a></li>
+        <li><a href="pages/about.html">À propos</a></li>
+        <li><a href="pages/services.html">Services</a></li>
+        <li><a href="pages/gallery.html">Galerie</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO avec vidéo -->
+    <section class="hero" aria-label="Section d'accueil">
+    <video autoplay muted loop playsinline aria-hidden="true">
+        <source src="videos/tech.mp4" type="video/mp4" />
+    </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-texte">
+        <h1>Des solutions numériques qui font la différence</h1>
+        <p>Développement web, design et conseil IT pour votre entreprise.</p>
+        <a href="pages/services.html" class="btn">Découvrir nos services</a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section">
+      <div class="conteneur">
+        <div class="titre-section">
+          <h2>Nos services</h2>
+          <p>Ce que nous faisons pour vous</p>
+        </div>
+        <div class="grille-3">
+          <div class="carte">
+            <div class="icone-service">🌐</div>
+            <h3>Développement web</h3>
+            <p>Sites vitrines, e-commerce et applications web sur mesure, adaptés à tous les écrans.</p>
+          </div>
+          <div class="carte">
+            <div class="icone-service">🎨</div>
+            <h3>Design UI/UX</h3>
+            <p>Interfaces intuitives et esthétiques pour une expérience utilisateur agréable.</p>
+          </div>
+          <div class="carte">
+            <div class="icone-service">☁️</div>
+            <h3>Cloud & Hébergement</h3>
+            <p>Solutions cloud sécurisées, rapides et scalables pour vos projets professionnels.</p>
+          </div>
+          <div class="carte">
+            <div class="icone-service">📈</div>
+            <h3>SEO & Marketing</h3>
+            <p>Référencement naturel et stratégie digitale pour booster votre visibilité en ligne.</p>
+          </div>
+          <div class="carte">
+            <div class="icone-service">🔒</div>
+            <h3>Cybersécurité</h3>
+            <p>Audit et protection de vos systèmes contre les menaces numériques.</p>
+          </div>
+          <div class="carte">
+            <div class="icone-service">🤝</div>
+            <h3>Conseil IT</h3>
+            <p>Accompagnement personnalisé pour vos projets de transformation numérique.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TÉMOIGNAGES -->
+    <section class="section-grise" aria-label="Témoignages clients">
+      <div class="conteneur">
+        <div class="titre-section">
+          <h2>Ce que disent nos clients</h2>
+          <p>Ils nous font confiance</p>
+        </div>
+        <div class="grille-3">
+          <div class="temoignage">
+            <blockquote>"TechNova a transformé notre présence en ligne. Résultats visibles dès le premier mois !"</blockquote>
+            <cite>— Karim B., Directeur, BioStore Maroc</cite>
+          </div>
+          <div class="temoignage">
+            <blockquote>"Équipe réactive, professionnelle et à l'écoute. Je recommande sans hésiter."</blockquote>
+            <cite>— Sara M., Fondatrice, Atelier Créatif</cite>
+          </div>
+          <div class="temoignage">
+            <blockquote>"Notre application a été livrée dans les délais avec une qualité irréprochable."</blockquote>
+            <cite>— Youssef A., CTO, LogiTech Solutions</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPEL À L'ACTION -->
+    <section class="section" style="text-align:center;">
+      <div class="conteneur">
+        <h2 style="margin-bottom:12px;">Prêt à démarrer votre projet ?</h2>
+        <p style="color:var(--gris); margin-bottom:24px;">Contactez-nous dès aujourd'hui pour un devis gratuit.</p>
+        <a href="pages/contact.html" class="btn">Nous contacter</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grille">
+      <div>
+        <h4>TechNova</h4>
+        <p style="font-size:0.85rem;">Solutions numériques depuis 2018. Basés à Casablanca, Maroc.</p>
+      </div>
+      <div>
+        <h4>Plan du site</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pages/about.html">À propos</a></li>
+          <li><a href="pages/services.html">Services</a></li>
+          <li><a href="pages/gallery.html">Galerie</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="pages/services.html">Développement web</a></li>
+          <li><a href="pages/services.html">Design UI/UX</a></li>
+          <li><a href="pages/services.html">Cloud</a></li>
+          <li><a href="pages/services.html">SEO</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@technova.ma">contact@technova.ma</a></li>
+          <li><a href="tel:+212600000000">+212 6 00 00 00 00</a></li>
+          <li>Casablanca, Maroc</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p>© 2025 TechNova —
+        <a href="#" style="color:#9ca3af;">Mentions légales</a> ·
+        <a href="#" style="color:#9ca3af;">Politique de confidentialité</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

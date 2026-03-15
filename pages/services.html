@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — TechNova</title>
+  <meta name="description" content="Découvrez tous les services TechNova : développement web, design, cloud, SEO et conseil IT." />
+  <meta property="og:title" content="Services — TechNova" />
+  <meta property="og:description" content="Nos services numériques pour votre entreprise." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .hero-page {
+      background-color: var(--noir);
+      color: var(--blanc);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero-page h1 { font-size: 2rem; margin-bottom: 10px; }
+    .hero-page p  { color: #9ca3af; }
+
+    /* Details / Summary */
+    details {
+      border: 1px solid #e5e7eb;
+      border-radius: var(--rayon);
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    summary {
+      padding: 16px 20px;
+      font-weight: bold;
+      cursor: pointer;
+      background-color: var(--gris-clair);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.97rem;
+    }
+
+    summary::after {
+      content: "▼";
+      font-size: 0.75rem;
+      color: var(--gris);
+      transition: transform 0.2s;
+    }
+
+    details[open] summary::after {
+      transform: rotate(180deg);
+    }
+
+    details[open] summary {
+      background-color: #eff6ff;
+      color: var(--bleu);
+    }
+
+    .details-contenu {
+      padding: 18px 20px;
+      color: var(--gris);
+      font-size: 0.92rem;
+      line-height: 1.8;
+    }
+
+    .details-contenu ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .details-contenu ul li {
+      margin-bottom: 5px;
+    }
+
+    /* Tableau tarifs */
+    .tableau-wrap {
+      overflow-x: auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--bleu);
+      color: white;
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 10px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav>
+      <div class="logo">Tech<span>Nova</span></div>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="services.html" class="actif">Services</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO PAGE -->
+    <section class="hero-page">
+      <h1>Nos services</h1>
+      <p>Tout ce dont vous avez besoin pour réussir en ligne</p>
+    </section>
+
+    <!-- LISTE DES SERVICES avec details/summary -->
+    <section class="section">
+      <div class="conteneur">
+        <div class="titre-section">
+          <h2>Ce que nous proposons</h2>
+          <p>Cliquez sur un service pour en savoir plus</p>
+        </div>
+
+        <details>
+          <summary>🌐 Développement web</summary>
+          <div class="details-contenu">
+            <p>Nous créons des sites et applications web modernes, rapides et adaptés à tous les appareils.</p>
+            <ul>
+              <li>Sites vitrines et landing pages</li>
+              <li>Boutiques e-commerce (WooCommerce, Shopify)</li>
+              <li>Applications web sur mesure</li>
+              <li>Maintenance et mises à jour</li>
+            </ul>
+          </div>
+        </details>
+
+        <details>
+          <summary>🎨 Design UI/UX</summary>
+          <div class="details-contenu">
+            <p>Un bon design va au-delà du beau : il guide l'utilisateur et convertit les visiteurs en clients.</p>
+            <ul>
+              <li>Maquettes et prototypes interactifs</li>
+              <li>Charte graphique et identité visuelle</li>
+              <li>Tests utilisateurs et amélioration continue</li>
+              <li>Design system pour vos équipes</li>
+            </ul>
+          </div>
+        </details>
+
+        <details>
+          <summary>☁️ Cloud & Hébergement</summary>
+          <div class="details-contenu">
+            <p>Des infrastructures fiables, sécurisées et évolutives pour que votre site soit toujours en ligne.</p>
+            <ul>
+              <li>Hébergement mutualisé et VPS</li>
+              <li>Migration vers le cloud (AWS, Azure, GCP)</li>
+              <li>Sauvegardes automatiques</li>
+              <li>Certificats SSL et sécurisation</li>
+            </ul>
+          </div>
+        </details>
+
+        <details>
+          <summary>📈 SEO & Marketing digital</summary>
+          <div class="details-contenu">
+            <p>Attirez plus de visiteurs qualifiés sur votre site et convertissez-les en clients fidèles.</p>
+            <ul>
+              <li>Audit SEO complet</li>
+              <li>Optimisation on-page et technique</li>
+              <li>Création de contenu optimisé</li>
+              <li>Campagnes Google Ads et réseaux sociaux</li>
+            </ul>
+          </div>
+        </details>
+
+        <details>
+          <summary>🔒 Cybersécurité</summary>
+          <div class="details-contenu">
+            <p>Protégez votre entreprise contre les menaces numériques avec nos solutions de sécurité.</p>
+            <ul>
+              <li>Audit de sécurité et tests de pénétration</li>
+              <li>Mise en conformité RGPD</li>
+              <li>Formation des équipes</li>
+              <li>Surveillance et alertes en temps réel</li>
+            </ul>
+          </div>
+        </details>
+
+        <details>
+          <summary>🤝 Conseil IT</summary>
+          <div class="details-contenu">
+            <p>Un regard expert et neutre pour vous aider à prendre les bonnes décisions technologiques.</p>
+            <ul>
+              <li>Audit de votre infrastructure existante</li>
+              <li>Choix des outils et technologies</li>
+              <li>Accompagnement à la transformation digitale</li>
+              <li>Formation et coaching des équipes</li>
+            </ul>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- TABLEAU DE TARIFS avec colspan/rowspan -->
+    <section class="section-grise">
+      <div class="conteneur">
+        <div class="titre-section">
+          <h2>Nos tarifs</h2>
+          <p>Des formules adaptées à chaque besoin</p>
+        </div>
+        <div class="tableau-wrap">
+          <table class="tableau-tarifs">
+            <thead>
+              <tr>
+                <th rowspan="2">Service</th>
+                <th colspan="3">Formules</th>
+              </tr>
+              <tr>
+                <th>Starter</th>
+                <th>Pro <span class="badge">Populaire</span></th>
+                <th>Enterprise</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Développement web</strong></td>
+                <td>3 000 MAD</td>
+                <td class="highlight">8 000 MAD</td>
+                <td>Sur devis</td>
+              </tr>
+              <tr>
+                <td><strong>Design UI/UX</strong></td>
+                <td>2 000 MAD</td>
+                <td class="highlight">5 000 MAD</td>
+                <td>Sur devis</td>
+              </tr>
+              <tr>
+                <td><strong>Cloud & Hébergement</strong></td>
+                <td>200 MAD/mois</td>
+                <td class="highlight">500 MAD/mois</td>
+                <td>Sur devis</td>
+              </tr>
+              <tr>
+                <td><strong>SEO</strong></td>
+                <td>1 500 MAD/mois</td>
+                <td class="highlight">3 000 MAD/mois</td>
+                <td>Sur devis</td>
+              </tr>
+              <tr>
+                <td><strong>Support inclus</strong></td>
+                <td>Email uniquement</td>
+                <td class="highlight">Email + Téléphone</td>
+                <td>Dédié 24/7</td>
+              </tr>
+              <tr>
+                <td colspan="2" style="text-align:right; color:var(--gris); font-size:0.85rem;">
+                  Tous les prix sont HT
+                </td>
+                <td colspan="2" style="text-align:center;">
+                  <a href="contact.html" class="btn" style="font-size:0.85rem; padding:8px 16px;">Demander un devis</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grille">
+      <div>
+        <h4>TechNova</h4>
+        <p style="font-size:0.85rem;">Solutions numériques depuis 2018. Basés à Casablanca, Maroc.</p>
+      </div>
+      <div>
+        <h4>Plan du site</h4>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Développement web</a></li>
+          <li><a href="services.html">Design UI/UX</a></li>
+          <li><a href="services.html">Cloud</a></li>
+          <li><a href="services.html">SEO</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:contact@technova.ma">contact@technova.ma</a></li>
+          <li><a href="tel:+212600000000">+212 6 00 00 00 00</a></li>
+          <li>Casablanca, Maroc</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p>© 2025 TechNova —
+        <a href="#" style="color:#9ca3af;">Mentions légales</a> ·
+        <a href="#" style="color:#9ca3af;">Politique de confidentialité</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
